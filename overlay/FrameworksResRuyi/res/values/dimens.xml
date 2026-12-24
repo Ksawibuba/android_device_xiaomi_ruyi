@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="status_bar_height_default">114px</dimen>
+    <dimen name="status_bar_height_portrait">114px</dimen>
+
+    <!-- Main display -->
+    <dimen name="rounded_corner_radius">134px</dimen>
+    <dimen name="rounded_corner_radius_top">134px</dimen>
+    <dimen name="rounded_corner_radius_bottom">134px</dimen>
+
+    <!-- Cover display -->
+    <dimen name="secondary_rounded_corner_radius">128px</dimen>
+    <dimen name="secondary_rounded_corner_radius_top">128px</dimen>
+    <dimen name="secondary_rounded_corner_radius_bottom">50px</dimen>
+
+    <dimen name="rounded_corner_content_padding">69px</dimen>
+</resources>

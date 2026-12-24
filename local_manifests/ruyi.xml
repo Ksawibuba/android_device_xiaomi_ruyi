@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="ruyi" fetch="https://github.com/Ksawibuba" revision="lineage-24.0" />
+
+    <project path="device/xiaomi/ruyi" name="android_device_xiaomi_ruyi" remote="ruyi" />
+    <project path="device/xiaomi/ruyi-kernel" name="android_device_xiaomi_ruyi-kernel" remote="ruyi" />
+    <project path="device/xiaomi/sm8650-common" name="android_device_xiaomi_sm8650-common" remote="ruyi" />
+    <project path="vendor/xiaomi/ruyi" name="android_vendor_xiaomi_ruyi" remote="ruyi" />
+    <project path="vendor/xiaomi/sm8650-common" name="android_vendor_xiaomi_sm8650-common" remote="ruyi" />
+
+    <!-- Drop this line if another local manifest already syncs hardware/xiaomi -->
+    <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="ruyi" revision="lineage-23.2" />
+</manifest>
